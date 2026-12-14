@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">LUMA</string>
+    <string name="accessibility_service_label">LUMA LIVE Overlay</string>
+    <string name="accessibility_service_description">Optional overlay that draws the LUMA Live Capsule above the status bar and camera cutout area. Window content reading is disabled; LUMA never reads screen content, passwords, or text.</string>
+    <string name="overlay_channel_name">LUMA LIVE</string>
+    <string name="overlay_notif_title">LUMA LIVE is active</string>
+    <string name="overlay_notif_text">Live Capsule is running over other apps</string>
+</resources>

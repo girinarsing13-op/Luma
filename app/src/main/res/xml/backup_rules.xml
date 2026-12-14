@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Back up only app preferences; all other paths (including sharedpref/nova_heads_up_backup.xml, caches, and temp files) are excluded -->
+    <include domain="file" path="datastore/nova_island_settings.preferences_pb" />
+</full-backup-content>

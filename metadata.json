@@ -1,0 +1,6 @@
+{
+  "name": "LUMA",
+  "description": "LUMA brings your phone to life with intelligent interactions, live activities, notifications and beautifully integrated experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <!-- Back up/transfer only app preferences; all other domains/paths (including sharedpref/nova_heads_up_backup.xml) are excluded -->
+    <cloud-backup>
+        <include domain="file" path="datastore/nova_island_settings.preferences_pb" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="datastore/nova_island_settings.preferences_pb" />
+    </device-transfer>
+</data-extraction-rules>
